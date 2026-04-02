@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.pyd
+build/
+dist/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# YOLO & Models
+models/*.pt
+yolov8n.pt
+
+# Data & Results
+data/results/*.jpg
+data/results/*.png
+data/results/metadata.json
+data/uploads/*
+
+# OS
+.DS_Store
+Thumbs.db

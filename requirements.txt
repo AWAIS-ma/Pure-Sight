@@ -1,0 +1,10 @@
+streamlit==1.33.0
+opencv-python==4.9.0.80
+numpy==1.26.4
+ultralytics==8.1.0
+pillow==10.2.0
+
+# Optional but recommended
+scipy
+pandas
+matplotlib
